@@ -1,0 +1,8 @@
+PySide6
+numpy
+scipy
+sounddevice
+soundfile
+mido
+python-rtmidi
+pyinstaller
